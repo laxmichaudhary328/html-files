@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Form</title>
+</head>
+<body>
+    <h2>Online Job Application Form</h2>
+
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            Full Name:
+            <input type="text" name="name">
+            <br><br>
+
+            Email:
+            <input type="email" name="email">
+            <br><br>
+
+            Phone:
+            <input type="tel" name="phone">
+            <br><br>
+
+            Address:
+            <textarea name="address"></textarea>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Educational Qualification</legend>
+
+            Qualification:
+            <select name="qualification">
+                <option>SEE</option>
+                <option>+2</option>
+                <option>Bachelor</option>
+                <option>Master</option>
+            </select>
+            <br><br>
+
+            College Name:
+            <input type="text" name="college">
+            <br><br>
+
+            Passing Year:
+            <input type="number" name="year">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Work Experience</legend>
+
+            Experience:
+            <input type="radio" name="experience" value="Fresher">
+            Fresher
+
+            <input type="radio" name="experience" value="Experienced">
+            Experienced
+            <br><br>
+
+            Details:
+            <textarea name="details"></textarea>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Skills</legend>
+
+            <input type="checkbox" name="skill" value="HTML"> HTML
+            <input type="checkbox" name="skill" value="CSS"> CSS
+            <input type="checkbox" name="skill" value="Java"> Java
+            <input type="checkbox" name="skill" value="Python"> Python
+        </fieldset>
+
+        <br>
+
+        Resume Upload:
+        <input type="file" name="resume" accept=".pdf,.doc,.docx">
+        <br><br>
+
+        <input type="checkbox" name="declaration" required>
+        I hereby declare that the information provided is true.
+        <br><br>
+
+        <input type="submit" value="Submit Application">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>

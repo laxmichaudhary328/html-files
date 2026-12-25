@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Room Booking</title>
+</head>
+<body>
+    <h2>Online Hotel Room Booking Form</h2>
+
+    <form>
+        Guest Name:
+        <input type="text" name="guest" required>
+        <br><br>
+
+        Email:
+        <input type="email" name="email" required>
+        <br><br>
+
+        Phone:
+        <input type="tel" name="phone">
+        <br><br>
+
+        Check-in Date:
+        <input type="date" name="checkin">
+        <br><br>
+
+        Check-out Date:
+        <input type="date" name="checkout">
+        <br><br>
+
+        Room Type:
+        <select name="room">
+            <option>Single Room</option>
+            <option>Double Room</option>
+            <option>Deluxe Room</option>
+            <option>Family Room</option>
+        </select>
+        <br><br>
+
+        Number of Guests:
+        <input type="number" name="guests" min="1" max="10">
+        <br><br>
+
+        Special Requests:
+        <textarea name="requests" rows="4" cols="30"></textarea>
+        <br><br>
+
+        Payment Method:
+        <input type="radio" name="payment" value="Cash"> Cash
+        <input type="radio" name="payment" value="Card"> Card
+        <input type="radio" name="payment" value="Online"> Online Payment
+        <br><br>
+
+        <input type="submit" value="Book Room">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
